@@ -1,0 +1,75 @@
+{
+  "evaluation_policy_sha256": "62513b932f2489a609ec1a36887b66710f959d640e3ce3393aaff1bc7f7d063d",
+  "generation": {
+    "name": "D3.6",
+    "replay_deployment_id_internal": "29dd88b3ea0d72fbe686896466d66a0b52ee5b6e25111dd7c83b88cb8931412a",
+    "replay_profile_sha256": "077a249b77d7d60629fc4bc39ddbea2ef069054054fd490449037f099885461a",
+    "rules_hash": "4b29aaef5a07ba43ad59d2c4bffc783220222feb2ffe11addb75854265dc95d5"
+  },
+  "p5002": {
+    "constants": {
+      "anchor_slack_seconds": 300,
+      "bitcoind_sha256": {
+        "a": "986e63b3c8770f08d0059820ad3dd085d1ab9e1bea23946c243f858a06888a08",
+        "b": "30d4fa871a5447be1f57f195c3fd021c6fa44f920693aa4650e61769326edca8"
+      },
+      "block_seconds": 600,
+      "checkpoint_seconds": 3600,
+      "checkpoints": 26,
+      "clock_step_gap_seconds": 60,
+      "clock_step_record_seconds": 2,
+      "gap_seconds": 180,
+      "h0": 200,
+      "live_window_seconds": 1800,
+      "max_attempts": 3,
+      "node_versions": {
+        "a": 310100,
+        "b": 300300
+      },
+      "required_seconds": 86400,
+      "sample_seconds": 60,
+      "signet_challenge_hex": "51",
+      "stop_margin_seconds": 600
+    },
+    "fixed_lines": {
+      "s14_not_covered": "S14 heights not covered: every block containing a project REGISTER candidate; accepted REGISTER height; every block containing a project BEAT candidate; accepted BEAT height. Not counted from Regtest CI; open in P5-004 until a later Signet launch run under its own registration.",
+      "scope_b": "P5-002 scope (b): two private Signet nodes, the replay and the watcher only; no launch host, no REGISTER or BEAT, no Signet H0-1 Rust/Python comparison."
+    },
+    "pinned_commit": "4d5f2623193ece3ed6821db91dcf4f4e05a51665",
+    "tool_sha256": {
+      ".github/workflows/claude-track-p5002.yml": "3a5cd5e0f552444da8a4b530eb28e9d98c2b538e5f11bccb3b358e35b612a297",
+      "Cargo.lock": "ae2489787201c867d1fccbb05ef77adfbb25f585a472e434b750edc5ffce7055",
+      "crates/bitagi-cli/examples/test_only_signet_store_fixture.rs": "2e5e22a03dc4e457ca86f35b8aeaa54aa6631050bbf013d0723d369bf494280d",
+      "crates/bitagi-cli/src/monitor_alarms.rs": "2aef1f642132ff406ffaa9c2573535e2b87e2727d116b008f38ab688e94f8e1f",
+      "crates/bitagi-cli/src/monitor_tick.rs": "4c0a8f88fc902a9c264f9f3849ae542abae193627b609d7d5dbd6a961de5783d",
+      "docs/claude-track/formats/MONITOR_LOG_V1.md": "6b2ba611f965791e260eb7f3e6c73639c23f8f96cde517f3b36329c2f56765e6",
+      "docs/claude-track/formats/P5002_ENDURANCE_V1.md": "28b3c779a17ff08d4ea1447b1613be547a79683d95251e354f188102c55a6749",
+      "docs/policy/ACTIVE_VALIDATION_POLICY.json": "e3068586e6b875604dab31d14731dc313d1b440fe7785fbc37fb044acdee7a07",
+      "rust-toolchain.toml": "3ebdb2005cc3a5b3558c25aba129043fe701ecce1f2360b8b6672a97b55e810e",
+      "tools/claude_track_exit.py": "40caf7868028b91d32265066caacdffda7ec2c5da53ba0810f9f9b200996d632",
+      "tools/claude_track_monitor.py": "2c6b666f79c3127f5d4cc78e7ec6d422e747f0bf6fda04dc127aff2cde203a98",
+      "tools/claude_track_p5002_check.py": "4455612ca683eaf4424601332ef8b45baec36706ffc127d94c41dceb896255cb",
+      "tools/claude_track_p5002_confirm.py": "3bbe49de87a672127aac5401cb53dbcf21c7242ce72200f6eed7da87cecafea0",
+      "tools/claude_track_p5002_driver.py": "5083e1b6398d57ef9e5ea8cf48b8c7e748be755fe7fba092a004cc0d3bc351ba"
+    }
+  },
+  "pinned_files": {
+    ".github/workflows/claude-track-p5002.yml": "3a5cd5e0f552444da8a4b530eb28e9d98c2b538e5f11bccb3b358e35b612a297",
+    "docs/claude-track/formats/P5002_ENDURANCE_V1.md": "28b3c779a17ff08d4ea1447b1613be547a79683d95251e354f188102c55a6749",
+    "docs/claude-track/plans/CT-P3-045b_PREREGISTRATION_DRAFT_EN.md": "05139fde95b5a4cf51be733cfc438cb8aea27e52b175c00d85ce67f42c82674f",
+    "docs/claude-track/preregistration/CT_P5_005_REGISTRATION_V1_FOLLOW_UP_2.json": "c568a0c14da6f4c3b4a4853f07dbfa6e2267f5439f95f6185d17506f01de4cb5",
+    "tools/claude_track_exit.py": "40caf7868028b91d32265066caacdffda7ec2c5da53ba0810f9f9b200996d632",
+    "tools/claude_track_monitor.py": "2c6b666f79c3127f5d4cc78e7ec6d422e747f0bf6fda04dc127aff2cde203a98",
+    "tools/claude_track_p5002_check.py": "4455612ca683eaf4424601332ef8b45baec36706ffc127d94c41dceb896255cb",
+    "tools/claude_track_p5002_confirm.py": "3bbe49de87a672127aac5401cb53dbcf21c7242ce72200f6eed7da87cecafea0",
+    "tools/claude_track_p5002_driver.py": "5083e1b6398d57ef9e5ea8cf48b8c7e748be755fe7fba092a004cc0d3bc351ba"
+  },
+  "prior_registration_sha256": "55af241e1690fde2269fe157dbfe145602e2fcbe5fc95eb0e9a99e9b53d128ed",
+  "registration_key_ed25519_fingerprint": "SHA256:vSVjqy/2wHEi62/mOi56GwZMahrbIv2gTYe1xEDrZRM",
+  "release_class": "CLASS_T",
+  "schema": "BITAGI_CT_P5_005_REGISTRATION_V1_FOLLOW_UP_2_D3_6",
+  "schemas": {
+    "p5002_observation_list": "BITAGI_CT_OBSERVATION_LIST_V1",
+    "p5002_report": "BITAGI_CT_P5002_REPORT_V1"
+  }
+}
